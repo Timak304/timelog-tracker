@@ -1,0 +1,8 @@
+/.config
+/.classpath
+/.project
+/.settings
+/target
+/dockerfile
+/opencode-sandbox.bat
+/opencode-sandbox-build.bat
